@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TikTok广告投放怎么做？新手指南｜AI与跨境电商教程</title>
+<meta name="description" content="TikTok广告投放怎么做？新手先确认产品有自然点击与转化信号，再定预算上限、备多条素材、小步测试并按点击转化退货复盘。广告产品与规则以TikTok Shop官方最新口径为准，不承诺投放效果。" />
+<meta name="robots" content="index,follow,max-snippet:-1" />
+<link rel="canonical" href="https://guide.kailing168.com/articles/tiktok-ads-guide.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="TikTok广告投放怎么做？新手指南" />
+<meta property="og:description" content="TikTok广告投放怎么做？新手先确认产品有自然点击与转化信号，再定预算上限、备多条素材、小步测试并按点击转化退货复盘。广告产品与规则以TikTok Shop官方最新口径为准，不承诺投放效果。" />
+<meta property="og:url" content="https://guide.kailing168.com/articles/tiktok-ads-guide.html" />
+<style>
+    :root{
+      color-scheme:light dark;
+      --paper:#f6f2e8;
+      --surface:#fffdf7;
+      --surface-2:#ebe6d9;
+      --ink:#172019;
+      --muted:#5a655d;
+      --line:#c9c4b7;
+      --green:#174f3a;
+      --green-2:#267353;
+      --acid:#d8ee63;
+      --orange:#ec6d3b;
+      --blue:#cfe3ea;
+      --shadow:0 18px 45px rgba(32,50,40,.12);
+    }
+    @media (prefers-color-scheme:dark){
+      :root{
+        --paper:#111713;
+        --surface:#18211b;
+        --surface-2:#222c25;
+        --ink:#f1efe7;
+        --muted:#b8c0ba;
+        --line:#3e4941;
+        --green:#8fd4ad;
+        --green-2:#a9e1c0;
+        --acid:#c8df5a;
+        --orange:#ff8b5d;
+        --blue:#29424b;
+        --shadow:0 18px 50px rgba(0,0,0,.28);
+      }
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:var(--paper);
+      color:var(--ink);
+      font-family:"Noto Sans SC",system-ui,sans-serif;
+      line-height:1.65;
+      overflow-x:hidden;
+    }
+    button,input{font:inherit}
+    a{color:inherit}
+    button{color:inherit}
+    :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+    .page{width:min(1180px,calc(100% - 40px));margin:auto}
+    .topline{
+      display:flex;align-items:center;justify-content:space-between;gap:20px;
+      padding:22px 0;border-bottom:1px solid var(--line);
+    }
+    .series{font:600 12px/1.2 "IBM Plex Mono",monospace;letter-spacing:.08em;color:var(--green)}
+    .jump{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+    .jump a{text-decoration:none;font-size:13px;font-weight:700;padding:7px 11px;border:1px solid transparent}
+    .jump a:hover{border-color:var(--line);background:var(--surface)}
+    .jump a.current{background:var(--green);color:var(--paper)}
+    .hero{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(360px,.96fr);gap:58px;align-items:center;padding:78px 0 88px}
+    .eyebrow{display:flex;align-items:center;gap:12px;font:600 12px/1.2 "IBM Plex Mono",monospace;color:var(--green);letter-spacing:.06em}
+    .eyebrow::before{content:"";width:44px;height:5px;background:var(--orange)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-family:"ZCOOL XiaoWei",serif;font-size:clamp(44px,6.4vw,82px);line-height:1.06;font-weight:400;letter-spacing:-.035em;margin:22px 0 26px;max-width:760px}
+    h1 span{display:block;color:var(--green)}
+    .lead{font-size:clamp(17px,2vw,21px);line-height:1.75;max-width:640px;color:var(--muted);margin-bottom:34px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{border:1px solid var(--green);background:var(--green);color:var(--paper);padding:12px 17px;font-weight:800;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:9px}
+    .btn:hover{background:var(--green-2)}
+    .btn.secondary{background:transparent;color:var(--green)}
+    .btn.secondary:hover{background:var(--surface)}
+    .workflow-visual{position:relative;background:var(--green);color:#f8f6ee;padding:28px;box-shadow:var(--shadow);transform:rotate(1.2deg)}
+    .workflow-visual::before{content:"";position:absolute;inset:10px -10px -10px 10px;border:1px solid var(--orange);z-index:-1}
+    .visual-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:19px;border-bottom:1px solid rgba(255,255,255,.25);font:600 12px/1.2 "IBM Plex Mono",monospace;letter-spacing:.08em}
+    .status{display:flex;align-items:center;gap:7px}.status i{width:8px;height:8px;background:var(--acid);border-radius:50%}
+    .pipeline{padding:28px 0 14px;display:grid;gap:13px}
+    .pipe{display:grid;grid-template-columns:38px 1fr auto;gap:13px;align-items:center;padding:14px;background:rgba(255,255,255,.08)}
+    .pipe b{font:600 12px/1 "IBM Plex Mono",monospace;color:var(--acid)}
+    .pipe strong{font-size:14px}.pipe small{font-size:11px;color:#cfddd4}
+    .pipe em{font-style:normal;font-size:10px;color:#0b3021;background:var(--acid);padding:4px 7px;font-weight:800}
+    .signal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+    .signal div{background:#f8f6ee;color:#172019;padding:15px}
+    .signal small{display:block;color:#566159;font-size:10px;letter-spacing:.08em}.signal strong{font:600 23px/1.3 "IBM Plex Mono",monospace}
+    .note-strip{border-block:1px solid var(--line);padding:16px 0;background:var(--surface)}
+    .ticker{width:min(1180px,calc(100% - 40px));margin:auto;display:flex;gap:28px;justify-content:space-between;flex-wrap:wrap}
+    .ticker span{font:600 12px/1.3 "IBM Plex Mono",monospace;color:var(--muted)}
+    .ticker b{color:var(--ink)}
+    section{padding:96px 0}
+    .section-head{display:grid;grid-template-columns:.38fr .62fr;gap:40px;align-items:end;margin-bottom:46px}
+    .section-no{font:600 12px/1.2 "IBM Plex Mono",monospace;color:var(--orange)}
+    h2{font-family:"ZCOOL XiaoWei",serif;font-weight:400;font-size:clamp(34px,4.5vw,54px);line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+    .section-head p{color:var(--muted);font-size:16px;margin:0;max-width:690px}
+    .map-grid{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);background:var(--surface)}
+    .map-card{padding:25px 20px;min-height:220px;border-right:1px solid var(--line);position:relative}
+    .map-card:last-child{border-right:0}.map-card:nth-child(2),.map-card:nth-child(4){background:var(--surface-2)}
+    .map-card .num{font:600 12px/1 "IBM Plex Mono",monospace;color:var(--orange)}
+    .map-card h3{font-size:20px;line-height:1.35;margin:38px 0 10px}.map-card p{font-size:13px;color:var(--muted);margin:0}
+    .map-card::after{content:"→";position:absolute;right:-12px;top:33px;width:23px;height:23px;display:grid;place-items:center;background:var(--ink);color:var(--paper);z-index:2;font-size:12px}
+    .map-card:last-child::after{display:none}
+    .module-area{background:var(--ink);color:var(--paper)}
+    @media (prefers-color-scheme:dark){.module-area{background:#090d0a;color:#f1efe7}}
+    .module-area .section-head p{color:#bdc7bf}.module-area .section-no{color:var(--acid)}
+    .module-switcher{display:grid;grid-template-columns:300px 1fr;gap:34px}
+    .module-tabs{display:grid;align-content:start;border-top:1px solid rgba(255,255,255,.25)}
+    .module-tab{background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.25);color:#cbd4cd;text-align:left;padding:17px 4px;cursor:pointer;display:grid;grid-template-columns:36px 1fr;gap:10px;font-weight:700}
+    .module-tab span{font:600 11px/1.6 "IBM Plex Mono",monospace;color:var(--acid)}
+    .module-tab[aria-selected="true"]{color:#fff;background:linear-gradient(90deg,rgba(216,238,99,.14),transparent);padding-left:12px}
+    .lesson{display:none;background:#f7f3e8;color:#172019;padding:38px 40px;min-height:420px;box-shadow:0 20px 55px rgba(0,0,0,.22)}
+    .lesson.active{display:block}.lesson-kicker{font:600 11px/1 "IBM Plex Mono",monospace;color:#8c3d21;letter-spacing:.08em}.lesson h3{font-family:"ZCOOL XiaoWei",serif;font-size:36px;font-weight:400;margin:15px 0 12px}.lesson>.intro{color:#5d675f;max-width:690px}
+    .lesson-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#c8c3b7;border:1px solid #c8c3b7;margin-top:30px}
+    .lesson-step{background:#fffdf7;padding:20px}.lesson-step b{display:block;color:#174f3a;font:600 11px/1.2 "IBM Plex Mono",monospace;margin-bottom:12px}.lesson-step strong{display:block;font-size:16px;margin-bottom:7px}.lesson-step p{font-size:13px;color:#5d675f;margin:0}
+    .callout{margin-top:22px;background:#d8ee63;padding:15px 18px;color:#172019;font-size:14px;display:flex;gap:10px;align-items:flex-start}.callout b{white-space:nowrap}
+    .toolkit{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:start}
+    .checklist{border-top:1px solid var(--line)}
+    .check{display:grid;grid-template-columns:36px 1fr auto;gap:14px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line)}
+    .check-mark{width:25px;height:25px;border:1px solid var(--green);display:grid;place-items:center;color:var(--green);font:600 12px/1 "IBM Plex Mono",monospace}
+    .check strong{display:block;margin-bottom:4px}.check p{color:var(--muted);font-size:14px;margin:0}.check code{font:600 11px/1 "IBM Plex Mono",monospace;background:var(--surface-2);padding:6px 8px;color:var(--green)}
+    .calc{background:var(--green);color:#f7f3e8;padding:30px;position:sticky;top:20px;box-shadow:var(--shadow)}
+    .calc h3{font-family:"ZCOOL XiaoWei",serif;font-size:31px;font-weight:400;margin-bottom:8px}.calc>p{color:#cfddd4;font-size:13px}
+    .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:11px;color:#cfddd4;margin-bottom:5px}.field input{width:100%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;padding:11px 12px;border-radius:0}.field input:focus{border-color:var(--acid);outline:none}.calc button{width:100%;margin-top:14px;background:var(--acid);color:#133122;border:0;padding:12px;font-weight:800;cursor:pointer}.results{display:grid;grid-template-columns:1fr 1fr;margin-top:17px;border-top:1px solid rgba(255,255,255,.25);padding-top:17px;gap:15px}.results small{display:block;color:#cfddd4;font-size:10px}.results strong{font:600 24px/1.4 "IBM Plex Mono",monospace}.results .warn{color:#ffd4c3}.formula{font:500 10px/1.6 "IBM Plex Mono",monospace;color:#aebdb3;margin-top:15px}
+    .sprint{background:var(--blue)}
+    .days{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+    .day{background:var(--surface);padding:18px 15px;min-height:190px;border-top:5px solid var(--green)}
+    .day:nth-child(4),.day:nth-child(7){border-color:var(--orange)}.day b{font:600 11px/1 "IBM Plex Mono",monospace;color:var(--green)}.day h3{font-size:16px;margin:16px 0 8px;line-height:1.4}.day p{font-size:12px;color:var(--muted);margin:0}
+    .articles-section{background:var(--surface)}
+    .article-index{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:54px}
+    .article-card{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:24px;border:1px solid var(--line);text-decoration:none;background:var(--paper)}
+    .article-card:hover{border-color:var(--green);background:var(--surface-2)}
+    .article-card .article-no{font:600 12px/1.3 "IBM Plex Mono",monospace;color:var(--orange)}
+    .article-card h3{font-size:20px;line-height:1.45;margin:0 0 8px}
+    .article-card p{font-size:13px;color:var(--muted);margin:0}
+    .article-card span:last-child{display:block;margin-top:14px;color:var(--green);font-size:13px;font-weight:800}
+    .article-post{max-width:860px;margin:0 auto;padding:74px 0;border-top:1px solid var(--line)}
+    .article-post:first-of-type{border-top:0}
+    .article-meta{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:20px;font:600 11px/1.3 "IBM Plex Mono",monospace;color:var(--muted)}
+    .article-post h1{font-size:clamp(38px,5.2vw,62px);max-width:none;margin:0 0 22px}
+    .article-summary{font-size:17px;line-height:1.8;padding:21px 24px;background:var(--blue);border-top:5px solid var(--green);margin:0 0 46px}
+    .article-post h2{font-family:"Noto Sans SC",sans-serif;font-size:26px;line-height:1.4;font-weight:800;letter-spacing:-.01em;margin:48px 0 16px}
+    .article-post p{font-size:16px;line-height:1.9;margin-bottom:18px}
+    .article-post strong{font-weight:800;color:var(--green)}
+    .formula-block{font:600 14px/1.75 "IBM Plex Mono",monospace;background:var(--ink);color:var(--paper);padding:18px 20px;margin:24px 0}
+    .translation-list{list-style:none;margin:22px 0 8px;padding:0;border-top:1px solid var(--line)}
+    .translation-list li{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+    .faq{margin-top:54px;padding-top:6px}
+    .faq h2{margin-bottom:22px}
+    .faq-item{padding:19px 0;border-top:1px solid var(--line)}
+    .faq-item:last-child{border-bottom:1px solid var(--line)}
+    .faq-item h3{font-size:16px;line-height:1.55;margin:0 0 7px}
+    .faq-item p{font-size:14px;color:var(--muted);margin:0}
+    .related{margin-top:38px;padding:20px 0;border-block:1px solid var(--line);font-size:14px}
+    .related b{font:600 11px/1.3 "IBM Plex Mono",monospace;color:var(--orange);margin-right:12px}
+    .related a{color:var(--green);font-weight:800;text-decoration-thickness:1px;text-underline-offset:4px}
+    .video-embed{margin-top:38px;padding:24px;border:1px solid var(--line);background:var(--surface)}
+    .video-embed b{font:600 11px/1.3 "IBM Plex Mono",monospace;color:var(--orange);display:block;margin-bottom:14px;letter-spacing:.08em}
+    .video-embed .video-frame{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:#000}
+    .video-embed .video-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+    .video-embed p{font-size:13px;color:var(--muted);margin:12px 0 0;line-height:1.7}
+    .subscribe-section{padding:58px 0 92px}
+    .subscribe-panel{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);background:#174f3a;color:#f8f6ee;box-shadow:var(--shadow)}
+    .subscribe-copy{padding:42px 46px}
+    .subscribe-kicker{font:600 11px/1.2 "IBM Plex Mono",monospace;letter-spacing:.08em;color:var(--acid);margin-bottom:18px}
+    .subscribe-panel h2{font-size:clamp(32px,4vw,49px);margin-bottom:15px;max-width:650px}
+    .subscribe-copy>p{color:#d5e0d8;max-width:650px;margin-bottom:26px}
+    .subscribe-points{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;border-top:1px solid rgba(255,255,255,.25)}
+    .subscribe-points li{position:relative;padding:14px 0 14px 24px;border-bottom:1px solid rgba(255,255,255,.25);font-size:13px;color:#edf3ef}
+    .subscribe-points li::before{content:"✓";position:absolute;left:0;color:var(--acid);font-weight:800}
+    .subscribe-form-card{background:var(--acid);color:#172019;padding:42px 36px;display:flex;flex-direction:column;justify-content:center}
+    .subscribe-edition{font:600 11px/1.2 "IBM Plex Mono",monospace;letter-spacing:.06em;color:#355143;margin-bottom:14px}
+    .subscribe-form-card h3{font-family:"ZCOOL XiaoWei",serif;font-size:31px;line-height:1.25;font-weight:400;margin-bottom:9px}
+    .subscribe-form-card>p{font-size:13px;line-height:1.65;color:#405248;margin-bottom:18px}
+    .subscribe-form label{display:block;font-size:12px;font-weight:800;margin-bottom:7px}
+    .subscribe-row{display:grid;grid-template-columns:1fr auto;gap:8px}
+    .subscribe-row input{width:100%;min-width:0;border:1px solid #81913b;background:#fffdf7;color:#172019;padding:12px 13px;border-radius:0}
+    .subscribe-row input:focus{border-color:#172019;outline:none}
+    .subscribe-row button{border:1px solid #172019;background:#172019;color:#f8f6ee;padding:12px 16px;font-weight:800;cursor:pointer;white-space:nowrap}
+    .subscribe-row button:hover{background:#2f3d33}
+    .subscribe-status{min-height:22px;margin:10px 0 0;font-size:12px;color:#7a2f17;font-weight:700}
+    .subscribe-privacy{margin:8px 0 0!important;font-size:11px!important;color:#52624f!important}
+    .truth{display:grid;grid-template-columns:.72fr 1.28fr;gap:52px;align-items:start}
+    .quote{font-family:"ZCOOL XiaoWei",serif;font-size:clamp(30px,4vw,50px);line-height:1.35;color:var(--green);margin:0}
+    .rules{border-top:1px solid var(--line)}.rule{display:grid;grid-template-columns:80px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}.rule b{font:600 11px/1.4 "IBM Plex Mono",monospace;color:var(--orange)}.rule strong{display:block;margin-bottom:5px}.rule p{font-size:14px;color:var(--muted);margin:0}
+    .closing{padding:65px 0 90px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.closing h2{margin:0;max-width:760px}.closing p{color:var(--muted);margin:10px 0 0}
+    .contact{padding:64px 0 84px;border-top:1px solid var(--line)}
+    .contact h2{margin:0 0 8px}
+    .contact-lead{color:var(--muted);margin:0 0 26px}
+    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .contact-card{background:var(--surface);border:1px solid var(--line);padding:26px 20px;text-align:center;box-shadow:var(--shadow)}
+    .contact-card img{width:160px;height:160px;max-width:100%}
+    .contact-card b{display:block;margin-top:14px}
+    .contact-card b a{color:var(--green)}
+    .contact-mail{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+    .contact-mail .btn{max-width:100%;word-break:break-all}
+    @media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+    footer{padding:22px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px}.mono{font-family:"IBM Plex Mono",monospace}
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;gap:48px;padding:58px 0 70px}.workflow-visual{max-width:650px}
+      .map-grid{grid-template-columns:1fr 1fr}.map-card{border-bottom:1px solid var(--line)}.map-card:nth-child(2n){border-right:0}.map-card:last-child{grid-column:1/-1}.map-card::after{display:none}
+      .module-switcher{grid-template-columns:1fr}.module-tabs{grid-template-columns:1fr 1fr}.module-tab{padding:13px 10px}
+      .toolkit,.truth{grid-template-columns:1fr}.calc{position:static}.days{grid-template-columns:repeat(2,1fr)}.day:last-child{grid-column:1/-1}
+      .article-index{grid-template-columns:1fr}.subscribe-panel{grid-template-columns:1fr}.subscribe-form-card{padding:34px 46px}
+    }
+    @media (max-width:620px){
+      .page,.ticker{width:min(100% - 28px,1180px)}.topline{align-items:flex-start}.jump a{padding:5px 6px}
+      .hero{padding:46px 0 62px}.lead{font-size:16px}.hero-actions{display:grid}.btn{justify-content:center}.workflow-visual{padding:19px;transform:none}.workflow-visual::before{display:none}.signal{grid-template-columns:1fr}.pipe{grid-template-columns:31px 1fr}.pipe em{display:none}
+      section{padding:70px 0}.section-head{grid-template-columns:1fr;gap:15px;margin-bottom:32px}.map-grid{grid-template-columns:1fr}.map-card,.map-card:nth-child(2n){border-right:0}.map-card:last-child{grid-column:auto}.map-card{min-height:auto;padding:22px}.map-card h3{margin:25px 0 8px}
+      .module-tabs{grid-template-columns:1fr 1fr}.module-tab{font-size:12px;grid-template-columns:26px 1fr}.lesson{padding:27px 20px;min-height:0}.lesson h3{font-size:29px}.lesson-steps{grid-template-columns:1fr}.callout{display:block}.callout b{display:block;margin-bottom:5px}
+      .check{grid-template-columns:30px 1fr}.check code{grid-column:2}.calc{padding:24px 20px}.calc-grid{grid-template-columns:1fr 1fr}.results strong{font-size:20px}
+      .days{grid-template-columns:1fr}.day:last-child{grid-column:auto}.day{min-height:auto}.truth{gap:34px}.rule{grid-template-columns:60px 1fr}.closing{grid-template-columns:1fr}.closing .btn{width:100%}footer{flex-direction:column}
+      .article-index{margin-bottom:30px}.article-card{grid-template-columns:38px 1fr;padding:19px 16px}.article-post{padding:56px 0}.article-post h1{font-size:36px;line-height:1.16}.article-summary{font-size:15px;padding:18px}.article-post h2{font-size:22px;margin-top:40px}.article-post p{font-size:15px}.related b{display:block;margin:0 0 7px}
+      .subscribe-section{padding:38px 0 64px}.subscribe-copy,.subscribe-form-card{padding:29px 21px}.subscribe-points{grid-template-columns:1fr}.subscribe-row{grid-template-columns:1fr}.subscribe-row button{width:100%}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<header style="padding:16px 20px"><a href="/">← AI与跨境电商教程首页</a></header>
+<main style="max-width:860px;margin:0 auto;padding:0 20px 60px">
+<article class="article-post" id="tiktok-ads-guide" itemscope itemtype="https://schema.org/Article">
+          <meta itemprop="description" content="TikTok广告投放怎么做？新手先确认产品有自然点击与转化信号，再定预算上限、备多条素材、小步测试并按点击转化退货复盘。广告产品与规则以TikTok Shop官方最新口径为准，不承诺投放效果。">
+          <div class="article-meta"><span>平台实操</span><time datetime="2026-12-19" itemprop="datePublished">2026-12-19</time><span>广告投放</span></div>
+          <h1 itemprop="headline">TikTok广告投放怎么做？新手指南</h1>
+          <p class="article-summary"><strong>要点摘要：</strong>TikTok广告是放大器，不是救命药。产品先要有自然点击、加购或出单信号，再用小预算、多素材测试，达标才加码。广告产品、计费与审核规则以TikTok Shop官方最新口径为准。</p>
+          <div itemprop="articleBody">
+            <h2>一、先说结论：没信号别投广告</h2>
+            <p>新手最常见的浪费，是产品还没人点、详情页还没跑通，就靠广告买流量，结果只是更快地证明没人买。投广告前先确认三件事：商品卡或短视频有真实点击，价格带与同行可比，库存和发货能承接订单。可执行动作：选一款已有自然信号的产品做首投，不要全店一起投。检查清单：□ 有点击或加购信号 □ 毛利算过含广告费 □ 库存可承接 □ 退货地址可用。没有信号先改产品和素材，不要用预算掩盖问题。</p>
+            <h2>二、投前算账：先定能承受的获客成本</h2>
+            <p>广告能不能投，先看一单能留出多少钱买流量。把售价减去货品、物流、平台与达人佣金、退货损耗和目标利润，剩下的才是广告预算空间；算出来是负数，投得越准亏得越快。费率与计费方式以官方最新口径为准，本文不写具体数字。可执行动作：每款产品写一张利润表，标出单均广告费上限和止损线。检查清单：□ 成本项列全 □ 广告费上限已定 □ 止损线已定 □ 不靠感觉加预算。账算不清，广告后台再熟也没用。</p>
+            <h2>三、素材准备：一条视频不够测</h2>
+            <p>TikTok广告效果很大程度由素材决定，同一产品不同钩子结果可能完全不同。准备多条短视频，分别从痛点、演示、对比、场景切入，前几秒讲清卖给谁、解决什么问题，并与商品页承诺一致，避免夸大宣传和侵权素材。可执行动作：每款至少备几条角度不同的素材，标题和封面与产品对应。检查清单：□ 钩子角度不重复 □ 卖点可验证 □ 无侵权音乐画面 □ 落地商品一致。素材太少，测不出是产品不行还是视频不行。</p>
+            <h2>四、小步测试：预算和变量一次只动一个</h2>
+            <p>测试期不要频繁改预算、换素材、调价格同时进行，否则数据无法归因。先用可承受的小预算跑出点击与转化信号，观察要覆盖正常流量波动，不要凭几小时数据下结论；具体投放产品和设置以站内后台最新口径为准。可执行动作：记录每条素材的曝光、点击、加购、下单和花费，固定节奏复盘。检查清单：□ 一次只改一个变量 □ 数据按素材记录 □ 不追单日波动 □ 达到止损线就停。测试买的是证据，不是订单幻觉。</p>
+            <h2>五、看数据：点击、转化、退货一起看</h2>
+            <p>曝光高没点击，多半是钩子或主图问题；点击高没下单，查价格、评价、运费和详情页；下单多但退货高，广告放大的可能是误解和差评。还要把广告订单与自然订单分开看，避免把本来会成交的单算成广告功劳。可执行动作：按素材和产品两层复盘，淘汰无点击素材，保留能带来合格订单的组合。检查清单：□ 三组数据齐看 □ 广告与自然分开 □ 差评关键词已归纳 □ 退货计入利润。只看成交金额会把亏损投成“爆款”。</p>
+            <h2>六、达标放大：加预算也要分步</h2>
+            <p>测试达标后再逐步加预算和补素材，同时盯库存、发货时效和客服响应。放量时如果转化明显下滑，先查素材疲劳、受众变宽和履约问题，不要只会继续加钱。可执行动作：每次调整后留出观察期，补货与达人合作同步排期。检查清单：□ 加预算分步 □ 库存同步补 □ 新素材持续上 □ 履约不掉链。广告放大的是已验证的组合，不是希望。</p>
+            <h2>七、5个常见坑</h2>
+            <p>1. 没自然信号就投广告买流量；2. 不算毛利，越投越亏；3. 只备一条素材就判产品死刑；4. 频繁改设置，数据无法归因；5. 只看成交额，不看退货和利润。检查清单：□ 先有信号 □ 先算账 □ 多素材 □ 少改动 □ 看利润。原则：小预算测证据，达标才放大。</p>
+          </div>
+          <section class="faq" aria-label="常见问题">
+            <h2>常见问题</h2>
+            <div class="faq-item"><h3>Q1：TikTok新店一开店就要投广告吗？</h3><p>不建议。先让产品拿到自然点击、加购或出单信号，确认价格和详情页跑得通，再用小预算测试广告。</p></div>
+            <div class="faq-item"><h3>Q2：TikTok广告预算新手定多少？</h3><p>没有通用数字。先算单均利润能留出多少广告费，再定可承受的测试预算和止损线，计费以官方最新口径为准。</p></div>
+            <div class="faq-item"><h3>Q3：广告有点击没订单怎么办？</h3><p>先查价格、评价、运费、详情页与素材承诺是否一致；点击说明钩子有效，转化卡点多在商品页。</p></div>
+            <div class="faq-item"><h3>Q4：一条素材跑多久判断好坏？</h3><p>要覆盖正常流量波动并看点击、转化、退货三组数据，不要凭几小时或单日结果下结论。</p></div>
+            <div class="faq-item"><h3>Q5：投广告能保证出单吗？</h3><p>不能。广告只放大已有信号，产品、价格、素材和履约不行时，投放只会更快暴露问题。</p></div>
+          </section>
+          <p class="related"><b>相关阅读</b><a href="/articles/tiktok-product-testing-guide.html">TikTok测品怎么做？小单测试指南</a><a href="/articles/tiktok-short-video-selling-guide.html">TikTok短视频带货怎么做？新手指南</a><a href="/articles/tiktok-product-card-traffic.html">TikTok Shop商品卡流量运营指南</a><a href="/articles/tiktok-affiliate-guide.html">TikTok达人带货怎么做？新手合作指南</a></p>
+        </article>
+</main>
+<footer style="padding:20px;text-align:center"><a href="/">返回首页看全部文章</a></footer>
+</body>
+</html>
